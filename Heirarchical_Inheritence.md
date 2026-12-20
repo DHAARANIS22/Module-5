@@ -31,6 +31,55 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
+```
+class Person:
+    def getdata(self):
+        self.name = input("Enter Name: ")
+        self.age = int(input("Enter Age: "))
+ 
+class Employee(Person):
+    def getemp(self):
+        self.getdata()
+        self.salary = int(input("Enter Salary: "))
+ 
+    def displayemp(self):
+        print("Employee Name:", self.name)
+        print("Age:", self.age)
+        print("Salary:", self.salary)
+ 
+class Patient(Person):
+    def getpatient(self):
+        self.getdata()
+        self.disease = input("Enter Disease: ")
+ 
+    def displaypatient(self):
+        print("Patient Name:", self.name)
+        print("Age:", self.age)
+        print("Disease:", self.disease)
+ 
+e = Employee()
+e.getemp()
+e.displayemp()
+ 
+p = Patient()
+p.getpatient()
+p.displaypatient()
+```
 ## Sample Output
+```
+Enter Name: Rahul
+Enter Age: 25
+Enter Salary: 30000
+Employee Name: Rahul
+Age: 25
+Salary: 30000
 
+Enter Name: Priya
+Enter Age: 30
+Enter Disease: Fever
+Patient Name: Priya
+Age: 30
+Disease: Fever
+```
+## Result
+The Python program was successfully executed using Hierarchical Inheritance to input and display Employee and Patient details.
